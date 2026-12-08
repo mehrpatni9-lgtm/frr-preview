@@ -494,3 +494,5 @@ a.crow:hover{background:var(--mist)}
 .stmt{margin-top:28px}
 .stmt p:first-child{border-top:0}
 .sec.proof{padding-top:40px}
+.pp h3 .li{display:inline-flex;vertical-align:2px;margin-left:10px;color:#8C95A3;transition:color .2s}
+.pp h3 .li:hover{color:#0A66C2}
