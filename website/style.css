@@ -625,3 +625,12 @@ footer .wrap{display:block}
 /* record: no rules, 8 Dec */
 .stmt p,.stmt p:first-child{border:0!important;padding:10px 0}
 .stmt b.m{border-bottom:0;background:linear-gradient(transparent 82%,rgba(201,82,27,.28) 82%)}
+/* phone: people as compact rows, bigger tap targets (QC 8 Dec) */
+@media(max-width:900px){
+ .trio{display:grid;grid-template-columns:1fr;gap:28px}
+ .trio .pp{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:start}
+ .trio .pp .ph{width:96px!important;margin:0}
+ .trio .pp .ph+div{padding-top:0!important}
+ .trio .pp h3{margin-top:0}
+ .cact span a,.who2 i{display:inline-block;padding:8px 0}
+}
