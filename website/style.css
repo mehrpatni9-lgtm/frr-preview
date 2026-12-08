@@ -566,3 +566,8 @@ footer .wrap{display:block}
 @media(max-width:900px){:root{--pad:44px}}
 .routes{margin-top:32px}
 .weigh+.cta,.sec.weigh{padding-bottom:64px}
+.fcols svg{width:16px!important;height:16px!important;flex:none}
+.who2 .ph{height:64px;line-height:0;padding:0!important;aspect-ratio:1}
+.who2 .ph svg{display:block;width:64px;height:64px}
+.recog>a,.recog>div{padding:22px 22px 22px;min-height:200px}
+@media(max-width:520px){.recog>a,.recog>div{padding:20px 18px}}
