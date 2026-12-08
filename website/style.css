@@ -561,3 +561,8 @@ footer .wrap{display:block}
  .fcols{grid-template-columns:1fr 1fr;gap:28px 16px}
  .fline{font-size:19px}
 }
+/* tighter rhythm, 8 Dec */
+:root{--pad:64px}
+@media(max-width:900px){:root{--pad:44px}}
+.routes{margin-top:32px}
+.weigh+.cta,.sec.weigh{padding-bottom:64px}
