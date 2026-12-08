@@ -306,3 +306,9 @@ nav .menu a small{display:block;font-size:12.5px;color:var(--stone)}
 .weigh .facts{border-top-color:#fff}.weigh .facts div{border-bottom-color:#26344A}
 .weigh .facts dt{color:#fff}.weigh .facts dd{color:#C3C8CF}
 @media(max-width:900px){.goalsel{flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none}.goalsel button{white-space:nowrap}}
+/* proof: one editorial statement, no counters */
+.sec.proof{padding:88px 0}
+.stmt{font-family:"Source Serif 4",Georgia,serif;font-size:44px;line-height:1.28;letter-spacing:-.01em;max-width:1040px;color:#2B3443}
+.stmt b{font-weight:500;color:var(--ink);background:linear-gradient(transparent 82%,rgba(201,82,27,.28) 82%)}
+.proof .fine{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:40px;padding-top:16px;border-top:1px solid var(--rule);font-size:13px;color:var(--stone)}
+@media(max-width:900px){.sec.proof{padding:56px 0}.stmt{font-size:28px}.proof .fine{flex-direction:column;gap:6px}}
