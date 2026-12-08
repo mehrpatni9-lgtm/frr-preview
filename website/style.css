@@ -591,3 +591,14 @@ footer .wrap{display:block}
  .origin .wrap{padding-top:48px;padding-bottom:40px}
  .origin svg.m{display:block;width:calc(100% + 48px);margin:28px -24px 0;height:auto}
 }
+/* origin v3: text row, full-width dot map below */
+.origin{display:block;min-height:0;padding:72px 0 40px}
+.origin:before{display:none}
+.origin .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;padding-top:0;padding-bottom:0}
+.otxt{max-width:none}.otxt2 p{color:#D5D9DF;font-size:18px}.otxt2 .sub{color:#9AA3B0;font-size:15.5px;margin-top:14px}
+.origin svg.d{position:static;width:100%;height:auto;margin-top:24px}
+@media(max-width:900px){
+ .origin{padding:48px 0 32px}
+ .origin .wrap{display:block}.otxt2{margin-top:14px}
+ .origin svg.m{width:100%;margin:20px 0 0}
+}
