@@ -622,3 +622,6 @@ footer .wrap{display:block}
  .cact{gap:16px}
 }
 @media(min-width:901px){.cta>img{object-position:60% 18%}}
+/* record: no rules, 8 Dec */
+.stmt p,.stmt p:first-child{border:0!important;padding:10px 0}
+.stmt b.m{border-bottom:0;background:linear-gradient(transparent 82%,rgba(201,82,27,.28) 82%)}
