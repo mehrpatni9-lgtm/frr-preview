@@ -481,3 +481,8 @@ a.crow:hover{background:var(--mist)}
  .cw{grid-column:1/-1;display:block}.cw .rgo{display:inline-block;margin-top:10px}
  .ca b{font-size:20px}
 }
+/* tighter join between goals and proof */
+.sec.proof{border-top:0!important;padding:8px 0 80px}
+.sec:has(+.proof){padding-bottom:56px}
+@media(max-width:900px){.sec.proof{padding:0 0 56px}.sec:has(+.proof){padding-bottom:40px}
+ .crow{align-items:start}.cw .rgo{display:table;margin-top:12px}}
