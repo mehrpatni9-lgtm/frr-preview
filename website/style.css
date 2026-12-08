@@ -436,3 +436,5 @@ h2{position:relative}
  .duo .pp>div:last-child{border-top:1px solid var(--rule);padding-top:16px;width:100%}
  .duo{gap:36px}
 }
+/* removed: double rule above headings (Mehr, 8 Dec) */
+.sec>.wrap>h2:first-child:before,.sec .head h2:before,.two>div>h2:before{content:none!important;display:none!important}
