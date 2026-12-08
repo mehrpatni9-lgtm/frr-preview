@@ -486,3 +486,8 @@ a.crow:hover{background:var(--mist)}
 .sec:has(+.proof){padding-bottom:56px}
 @media(max-width:900px){.sec.proof{padding:0 0 56px}.sec:has(+.proof){padding-bottom:40px}
  .crow{align-items:start}.cw .rgo{display:table;margin-top:12px}}
+/* window portraits (svg) */
+.pp .ph:before,.pp .ph:after{content:none!important}
+.pp .ph{background:none!important;border:0!important;padding:0!important;height:auto!important;overflow:visible!important}
+.pp .ph svg{display:block;width:100%;height:auto;overflow:visible}
+.pp .ph.sm{width:80px!important}
