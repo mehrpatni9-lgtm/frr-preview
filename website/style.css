@@ -443,3 +443,4 @@ h2{position:relative}
 .stmt p{padding:18px 0;border-bottom:1px solid var(--rule);font-size:40px;line-height:1.25}
 .stmt p:first-child{border-top:1px solid var(--ink)}
 @media(max-width:900px){.stmt p{font-size:26px;padding:14px 0}}
+.proof .fine{border-top:0;margin-top:16px;padding-top:0}
