@@ -444,3 +444,10 @@ h2{position:relative}
 .stmt p:first-child{border-top:1px solid var(--ink)}
 @media(max-width:900px){.stmt p{font-size:26px;padding:14px 0}}
 .proof .fine{border-top:0;margin-top:16px;padding-top:0}
+/* weigh: panes stack in one cell so the panel grows to the tallest, nothing cut */
+.panel{display:grid;min-height:0!important}
+.pane{position:relative!important;inset:auto!important;grid-area:1/1}
+/* portraits: a window. Frame on top and sides, head inside, open at the bottom */
+.pp .ph:before{inset:0!important}
+.pp .ph:after{inset:6px 6px 0 6px!important}
+.pp .ph img{margin-top:0!important;padding:14px 14px 0;box-sizing:border-box}
