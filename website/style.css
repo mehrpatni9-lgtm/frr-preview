@@ -438,3 +438,8 @@ h2{position:relative}
 }
 /* removed: double rule above headings (Mehr, 8 Dec) */
 .sec>.wrap>h2:first-child:before,.sec .head h2:before,.two>div>h2:before{content:none!important;display:none!important}
+/* proof: one line after another */
+.stmt{max-width:none}
+.stmt p{padding:18px 0;border-bottom:1px solid var(--rule);font-size:40px;line-height:1.25}
+.stmt p:first-child{border-top:1px solid var(--ink)}
+@media(max-width:900px){.stmt p{font-size:26px;padding:14px 0}}
