@@ -491,3 +491,6 @@ a.crow:hover{background:var(--mist)}
 .pp .ph{background:none!important;border:0!important;padding:0!important;height:auto!important;overflow:visible!important}
 .pp .ph svg{display:block;width:100%;height:auto;overflow:visible}
 .pp .ph.sm{width:80px!important}
+.stmt{margin-top:28px}
+.stmt p:first-child{border-top:0}
+.sec.proof{padding-top:40px}
