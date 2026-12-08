@@ -451,3 +451,33 @@ h2{position:relative}
 .pp .ph:before{inset:0!important}
 .pp .ph:after{inset:6px 6px 0 6px!important}
 .pp .ph img{margin-top:0!important;padding:14px 14px 0;box-sizing:border-box}
+/* weigh: hide inactive panes fully */
+.pane:not(.on){visibility:hidden}
+/* portrait window: fuller figure */
+.pp .ph img{padding:8px 8px 0!important;transform:scale(1.12)!important;transform-origin:50% 100%}
+/* compare v2: one row per country */
+.ctable{margin-top:28px;border-top:1px solid var(--ink)}
+.crow{display:grid;grid-template-columns:2.1fr 1fr 1.6fr 1.3fr 1.6fr 1.5fr;gap:20px;align-items:center;padding:18px 12px;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit;transition:background .25s,opacity .35s}
+a.crow:hover{background:var(--mist)}
+.chead{padding:12px 12px;font-size:13px;color:var(--stone);border-bottom:1px solid var(--rule)}
+.chead:hover{background:none}
+.cn{display:flex;align-items:center;gap:16px}
+.cn img{width:76px;height:56px;object-fit:cover;flex:none}
+.cn b{display:block;font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:24px;line-height:1.15}
+.cn small,.ca small{display:block;font-size:13px;color:var(--stone);margin-top:2px}
+.cr,.cc,.cb{font-size:15.5px;color:#2B3443}
+.ca b{display:block;font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:22px;color:var(--ink);white-space:nowrap}
+.cw{font-size:14.5px;color:var(--heritage);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rgo{font-size:13.5px;font-weight:500;color:var(--ink);padding-bottom:2px;border-bottom:1px solid var(--heritage);white-space:nowrap}
+.rgo.q{color:var(--stone);border-bottom-color:var(--rule)}
+.crow.dim{opacity:.25}
+@media(max-width:900px){
+ .chead{display:none}
+ .crow{grid-template-columns:1fr 1fr;gap:12px 16px;padding:22px 0}
+ a.crow:hover{background:none}
+ .cn{grid-column:1/-1}
+ .cn img{width:64px;height:48px}
+ .crow>span[data-l]:before{content:attr(data-l);display:block;font-size:12px;color:var(--stone);margin-bottom:2px}
+ .cw{grid-column:1/-1;display:block}.cw .rgo{display:inline-block;margin-top:10px}
+ .ca b{font-size:20px}
+}
