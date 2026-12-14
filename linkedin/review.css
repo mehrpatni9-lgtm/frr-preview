@@ -1,0 +1,37 @@
+/* Review layer for Jay's LinkedIn page (review.js). Ink #0F1B2D, heritage #C9521B, mist #F3F4F6, Public Sans. */
+.bar.rv-bar{flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;border-top:1px solid #E3E6EA;padding:8px 16px 10px}
+.rv-act{display:flex;align-items:center;gap:16px}
+.rv-bar .copy{margin-left:auto}
+.rv-tick{all:unset;cursor:pointer;box-sizing:border-box;width:40px;height:40px;border:1.5px solid #0F1B2D;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;color:#0F1B2D}
+.rv-tick.on{background:#0F1B2D;color:#fff;cursor:default}
+.rv-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font:500 14px/1 "Public Sans",system-ui,sans-serif;color:#0F1B2D;padding:13px 0;min-height:14px}
+.rv-btn svg{flex:none}
+.rv-btn:focus-visible,.rv-tick:focus-visible,.rv-send:focus-visible,.rv-house:focus-visible{outline:2px solid #C9521B;outline-offset:2px}
+.rv-status{flex:1 0 100%;font-size:13.5px;color:#5F6670;line-height:1.4}
+.rv-status:empty{display:none}
+.rv-status.err{color:#B3261E}
+.rv-edited{padding:0 16px 12px;font-size:13px;color:#5F6670}
+.rv-edited[hidden]{display:none}
+.rv-edit{display:block;width:100%;min-height:160px;font:15px/1.5 "Public Sans",system-ui,sans-serif;color:#1D2226;border:1px solid #C9521B;border-radius:6px;padding:10px 12px;resize:vertical;background:#fff}
+.rv-row{display:flex;justify-content:flex-end;align-items:center;gap:18px;margin-top:8px}
+.cap .rv-row{margin-bottom:10px}
+.rv-send{all:unset;cursor:pointer;font:500 14px/1 "Public Sans",system-ui,sans-serif;background:#0F1B2D;color:#fff;padding:12px 18px;border-radius:6px}
+.rv-send:disabled{opacity:.5;cursor:default}
+.rv-under{margin-top:10px}
+.rv-box{background:#fff;border-radius:8px;box-shadow:0 0 0 1px #E3E6EA;padding:12px}
+.rv-box[hidden]{display:none}
+.rv-box textarea{display:block;width:100%;font:15px/1.5 "Public Sans",system-ui,sans-serif;color:#0F1B2D;border:1px solid #D5D9DF;border-radius:6px;padding:10px 12px;resize:vertical}
+.rv-box textarea:focus,.rv-edit:focus{outline:none;border-color:#C9521B}
+.rv-thread{margin-top:6px}
+.rv-thread[hidden]{display:none}
+.rv-c{padding:12px 2px;border-bottom:1px solid #E3E6EA}
+.rv-c:last-child{border-bottom:0}
+.rv-meta{font-size:14px;color:#5F6670;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.rv-meta b{color:#0F1B2D;font-weight:500}
+.rv-meta em{font-style:normal;color:#C9521B;font-size:13px}
+.rv-text{margin-top:4px;font-size:15px;line-height:1.5;color:#2B3443}
+.rv-c.done .rv-text{color:#8A9099}
+.rv-house{all:unset;cursor:pointer;margin-left:auto;font:500 13px/1 "Public Sans",system-ui,sans-serif;color:#0F1B2D;padding:6px 0;border-bottom:1px solid #C9521B}
+.rv-edited{display:flex;align-items:baseline;gap:10px}
+.rv-edited em{font-style:normal;color:#C9521B}
+.rv-edited .rv-house{margin-left:0}
