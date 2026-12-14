@@ -637,5 +637,5 @@ footer .wrap{display:block}
 /* phone: nothing under 14px, bigger seal (Mehr, 15 Dec 2026) */
 @media(max-width:640px){
  .top svg{height:50px}
- small,.go,.disc,.copy,.k,.rgo,p.small,.fine span,.ca small{font-size:14px!important;line-height:1.45}
+ small,.go,span.go,.disc,.copy,.k,.rgo,.yr,span.yr,p.small,.fine span,.ca small,.pp i,i{font-size:14px!important;line-height:1.45}
 }
