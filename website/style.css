@@ -634,3 +634,8 @@ footer .wrap{display:block}
  .trio .pp h3{margin-top:0}
  .cact span a,.who2 i{display:inline-block;padding:8px 0}
 }
+/* phone: nothing under 14px, bigger seal (Mehr, 15 Dec 2026) */
+@media(max-width:640px){
+ .top svg{height:50px}
+ small,.go,.disc,.copy,.k,.rgo,p.small,.fine span,.ca small{font-size:14px!important;line-height:1.45}
+}
