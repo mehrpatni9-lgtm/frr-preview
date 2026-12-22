@@ -195,7 +195,7 @@ const REVIEW = (() => {
     const mehr = who() === 'Mehr';
     posts.forEach(p => {
       const of = k => entries.filter(e => e.kind === k && idOf(e) === p.id);
-      const ap = of('Approved').pop();
+      const ap = of('Approved').filter(e => !p.rev || e.time >= p.rev).pop();  // a changed post needs a fresh approval
       const tick = p.act.querySelector('.rv-tick');
       tick.classList.toggle('on', !!ap); tick.title = ap ? 'Approved by ' + ap.from : 'Approve';
       tick.setAttribute('aria-label', tick.title);
@@ -211,7 +211,7 @@ const REVIEW = (() => {
       if (p.src) p.src.value = live;
       if (!editing.has(p.id)) {
         p.cap.innerHTML = latest && !handled ? capHTML(live) : p.originalHTML;
-        p.note.hidden = !(latest && !handled);
+        p.note.hidden = !latest;  // keep 'Edited by Jay, Accepted' visible after the edit is built in
         // Mehr's housekeeping sits quietly beside the note; the edit itself is not repeated under the post.
         if (latest) p.note.innerHTML = 'Edited by ' + esc(latest.from)
           + (acc.has(latest.time) ? ' <em>Accepted</em>' : mehr && !handled ? ` <button class="rv-house" type="button" data-acc="${esc(latest.time)}">Accepted</button>` : '');
