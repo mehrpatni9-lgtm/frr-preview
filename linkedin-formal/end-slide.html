@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jay's LinkedIn (formal voice) | FRR</title><meta name="robots" content="noindex,nofollow"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Public Sans",system-ui,sans-serif;color:#0F1B2D;background:#F3F4F6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:40px 20px 80px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:40px;line-height:1.1}
+.lede{font-size:17px;color:#5F6670;margin-top:12px;line-height:1.55;max-width:720px}
+.feed{display:grid;gap:40px 28px;margin-top:40px;align-items:start}
+@media(min-width:760px){.feed{grid-template-columns:1fr 1fr}}@media(min-width:1120px){.feed{grid-template-columns:repeat(3,1fr)}}
+.post{min-width:0}
+.when{font-size:15px;color:#0F1B2D;font-weight:500;margin-bottom:10px;display:flex;gap:10px;align-items:baseline}
+.when span{color:#5F6670;font-weight:400;margin-left:auto}
+.li{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px #E3E6EA}
+.hd{display:flex;gap:10px;padding:12px 16px 8px;align-items:flex-start}.hd .dots{margin-left:auto;color:#5F6670;font-size:20px;line-height:1}
+.hd img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 12%}
+.hd b{display:block;font-size:14px;font-weight:600;color:#1D2226}
+.hd small{display:block;font-size:13.5px;color:#5F6670;line-height:1.35}
+.cap{padding:0 16px;font-size:14px;line-height:1.45;color:#1D2226}
+.cap.clip{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cap mark{background:#FBE7DC;color:#8A3410;padding:0 2px}
+.more{all:unset;cursor:pointer;display:block;padding:2px 16px 10px;font-size:14px;color:#5F6670;text-align:right}
+.cr{position:relative;background:#eee;overflow:hidden}.tr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.tr::-webkit-scrollbar{display:none}
+.tr img{flex:0 0 100%;width:100%;height:auto;scroll-snap-align:start;display:block}
+.n{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.6);color:#fff;font-size:14px;padding:3px 9px;border-radius:12px}
+.nv{all:unset;cursor:pointer;position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:26px;line-height:34px;text-align:center}.pv{left:8px}.nx{right:8px}
+.grid{display:grid;gap:2px;background:#fff}.grid .c{position:relative;overflow:hidden}.grid img{width:100%;height:100%;object-fit:cover;display:block}
+.g2{grid-template-columns:1fr 1fr;aspect-ratio:1/0.8}.g3{grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:1/1}.g3 .c:first-child{grid-row:1/3}.grid img{object-position:50% 25%}
+.g4{grid-template-columns:1fr 1fr 1fr;grid-template-rows:1.6fr 1fr;aspect-ratio:1/1.1}.g4 .c:first-child{grid-column:1/4}.grid b{position:absolute;inset:0;background:rgba(0,0,0,.45);color:#fff;font-size:22px;font-weight:500;display:flex;align-items:center;justify-content:center}
+.react{display:flex;justify-content:space-between;padding:8px 16px;font-size:12px;color:#5F6670}
+.lib{display:flex;justify-content:space-around;border-top:1px solid #E8E8E8;margin:4px 12px 0;padding:8px 0 10px;font-size:13.5px;font-weight:600;color:rgba(0,0,0,.6)}.lib span{display:inline-flex;align-items:center;gap:6px}
+.bar{margin-top:10px;background:#fff;border-radius:8px;box-shadow:0 0 0 1px #E3E6EA;padding:6px 14px;display:flex}
+.copy{all:unset;cursor:pointer;width:36px;height:36px;display:inline-grid;place-items:center;border-radius:6px;color:#5F6670}.copy:hover{background:rgba(0,0,0,.05);color:#0F1B2D}
+.copy svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.copy.done{color:#C9521B}
+.back{display:inline-block;font-size:15px;color:#5F6670;text-decoration:none;margin-bottom:28px}.back:hover{color:#0F1B2D}
+@media(max-width:640px){.cap{font-size:16px}.lib{font-size:14px}.lib svg{width:22px;height:22px}.hd b{font-size:16px}.hd small{font-size:14px}.when{font-size:16px}}
+.tabs{display:flex;gap:6px;margin:-6px 0 22px;border-bottom:1px solid #DDE1E6}.tabs a{padding:10px 14px;font-size:15px;font-weight:600;color:#5F6670;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}.tabs a.on{color:#0F1B2D;border-color:#E0712F}.intro{font-size:15px;color:#5F6670;margin:0 0 18px}
+.notes{margin-top:56px;font-size:15px;line-height:1.6;color:#2B3443}
+.notes h2{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:24px;margin:28px 0 8px}
+.notes ul{padding-left:18px}.notes a{color:#0F1B2D}
+</style><link rel="stylesheet" href="review.css"></head><body><div class="wrap">
+<a class="back" href="../">&#8249; The FRR rebrand</a>
+<h1>Jay's LinkedIn <small style="font-weight:400;opacity:.6">(formal voice)</small></h1>
+<nav class="tabs"><a href="index.html">Posts</a><a href="end-slide.html" class="on">End slide options</a></nav><p class="intro">Six options for the line on the closing slide. Approve the one you like, or leave a comment.</p><div class="feed"><article class="post" id="endopt-1-f" data-id="endopt-1-f" data-rev="">
+<p class="when">Option 1<span>End slide</span></p>
+<div class="li">
+ <div class="hd"><img src="img/avatar.jpg?v=1798164402" alt=""><div><b>Jay Mehta</b><small>Director, FRR Immigration</small><small>1d &#183; &#127760;&#xFE0E;</small></div><span class="dots">&#183;&#183;&#183;</span></div>
+ <div class="cap clip">Move borders, stay rooted.</div><button class="more" type="button">...more</button>
+ <div class="cr"><div class="tr"><img src="img/endopt-1.jpg?v=1798164402" alt="" loading="lazy" width="1080" height="1350"></div></div>
+ <div class="lib"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Comment</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg>Repost</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>Send</span></div>
+</div>
+<div class="bar"><button class="copy" type="button" title="Copy caption" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><textarea hidden>Move borders, stay rooted.</textarea></div>
+</article><article class="post" id="endopt-2-f" data-id="endopt-2-f" data-rev="">
+<p class="when">Option 2<span>End slide</span></p>
+<div class="li">
+ <div class="hd"><img src="img/avatar.jpg?v=1798164402" alt=""><div><b>Jay Mehta</b><small>Director, FRR Immigration</small><small>1d &#183; &#127760;&#xFE0E;</small></div><span class="dots">&#183;&#183;&#183;</span></div>
+ <div class="cap clip">Across borders, across generations.</div><button class="more" type="button">...more</button>
+ <div class="cr"><div class="tr"><img src="img/endopt-2.jpg?v=1798164402" alt="" loading="lazy" width="1080" height="1350"></div></div>
+ <div class="lib"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Comment</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg>Repost</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>Send</span></div>
+</div>
+<div class="bar"><button class="copy" type="button" title="Copy caption" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><textarea hidden>Across borders, across generations.</textarea></div>
+</article><article class="post" id="endopt-3-f" data-id="endopt-3-f" data-rev="">
+<p class="when">Option 3<span>End slide</span></p>
+<div class="li">
+ <div class="hd"><img src="img/avatar.jpg?v=1798164402" alt=""><div><b>Jay Mehta</b><small>Director, FRR Immigration</small><small>1d &#183; &#127760;&#xFE0E;</small></div><span class="dots">&#183;&#183;&#183;</span></div>
+ <div class="cap clip">New borders, for the next generation.</div><button class="more" type="button">...more</button>
+ <div class="cr"><div class="tr"><img src="img/endopt-3.jpg?v=1798164402" alt="" loading="lazy" width="1080" height="1350"></div></div>
+ <div class="lib"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Comment</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg>Repost</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>Send</span></div>
+</div>
+<div class="bar"><button class="copy" type="button" title="Copy caption" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><textarea hidden>New borders, for the next generation.</textarea></div>
+</article><article class="post" id="endopt-4-f" data-id="endopt-4-f" data-rev="">
+<p class="when">Option 4<span>End slide</span></p>
+<div class="li">
+ <div class="hd"><img src="img/avatar.jpg?v=1798164402" alt=""><div><b>Jay Mehta</b><small>Director, FRR Immigration</small><small>1d &#183; &#127760;&#xFE0E;</small></div><span class="dots">&#183;&#183;&#183;</span></div>
+ <div class="cap clip">Residence and citizenship planning, for the generations ahead.</div><button class="more" type="button">...more</button>
+ <div class="cr"><div class="tr"><img src="img/endopt-4.jpg?v=1798164402" alt="" loading="lazy" width="1080" height="1350"></div></div>
+ <div class="lib"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Comment</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg>Repost</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>Send</span></div>
+</div>
+<div class="bar"><button class="copy" type="button" title="Copy caption" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><textarea hidden>Residence and citizenship planning, for the generations ahead.</textarea></div>
+</article><article class="post" id="endopt-5-f" data-id="endopt-5-f" data-rev="">
+<p class="when">Option 5<span>End slide</span></p>
+<div class="li">
+ <div class="hd"><img src="img/avatar.jpg?v=1798164402" alt=""><div><b>Jay Mehta</b><small>Director, FRR Immigration</small><small>1d &#183; &#127760;&#xFE0E;</small></div><span class="dots">&#183;&#183;&#183;</span></div>
+ <div class="cap clip">One family, many borders.</div><button class="more" type="button">...more</button>
+ <div class="cr"><div class="tr"><img src="img/endopt-5.jpg?v=1798164402" alt="" loading="lazy" width="1080" height="1350"></div></div>
+ <div class="lib"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Comment</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg>Repost</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>Send</span></div>
+</div>
+<div class="bar"><button class="copy" type="button" title="Copy caption" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><textarea hidden>One family, many borders.</textarea></div>
+</article><article class="post" id="endopt-6-f" data-id="endopt-6-f" data-rev="">
+<p class="when">Option 6<span>End slide</span></p>
+<div class="li">
+ <div class="hd"><img src="img/avatar.jpg?v=1798164402" alt=""><div><b>Jay Mehta</b><small>Director, FRR Immigration</small><small>1d &#183; &#127760;&#xFE0E;</small></div><span class="dots">&#183;&#183;&#183;</span></div>
+ <div class="cap clip">Every move, planned for generations.</div><button class="more" type="button">...more</button>
+ <div class="cr"><div class="tr"><img src="img/endopt-6.jpg?v=1798164402" alt="" loading="lazy" width="1080" height="1350"></div></div>
+ <div class="lib"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Comment</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg>Repost</span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>Send</span></div>
+</div>
+<div class="bar"><button class="copy" type="button" title="Copy caption" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><textarea hidden>Every move, planned for generations.</textarea></div>
+</article></div>
+
+</div><script>
+document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{const c=b.previousElementSibling;c.classList.toggle('clip');b.textContent=c.classList.contains('clip')?'...more':'less'});
+document.querySelectorAll('.cr').forEach(c=>{const r=c.querySelector('.tr'),n=c.querySelector('.n'),t=r.querySelectorAll('img').length;
+const go=d=>r.scrollBy({left:d*r.clientWidth,behavior:'smooth'});if(c.querySelector('.pv')){c.querySelector('.pv').onclick=()=>go(-1);c.querySelector('.nx').onclick=()=>go(1)};
+r.onscroll=()=>{if(n)n.textContent=(Math.round(r.scrollLeft/r.clientWidth)+1)+' / '+t}});
+</script><script src="review.js"></script></body></html>
