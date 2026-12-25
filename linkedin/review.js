@@ -211,7 +211,7 @@ const REVIEW = (() => {
       if (p.src) p.src.value = live;
       if (!editing.has(p.id)) {
         p.cap.innerHTML = latest && !handled ? capHTML(live) : p.originalHTML;
-        p.note.hidden = !latest;  // keep 'Edited by Jay, Accepted' visible after the edit is built in
+        p.note.hidden = !latest || handled;  // Mehr 25 Dec: once an edit is built into a newer version, drop the tag so Jay reviews it fresh
         // Mehr's housekeeping sits quietly beside the note; the edit itself is not repeated under the post.
         if (latest) p.note.innerHTML = 'Edited by ' + esc(latest.from)
           + (acc.has(latest.time) ? ' <em>Accepted</em>' : mehr && !handled ? ` <button class="rv-house" type="button" data-acc="${esc(latest.time)}">Accepted</button>` : '');
