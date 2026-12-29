@@ -206,7 +206,7 @@ const REVIEW = (() => {
       const done = new Set(of('Done').map(e => e.text)), acc = new Set(of('Accepted').map(e => e.text));
       const edits = of('Suggestion').filter(s => parse(s.text).text);
       const latest = edits[edits.length - 1];
-      const handled = latest && p.rev && latest.time.slice(0, 10) <= p.rev;
+      const handled = latest && p.rev && latest.time <= p.rev;  // full timestamps: an edit made later the same day must still show (29 Dec fix)
       const live = latest && !handled ? parse(latest.text).text : p.original;
       if (p.src) p.src.value = live;
       if (!editing.has(p.id)) {
@@ -217,7 +217,7 @@ const REVIEW = (() => {
           + (acc.has(latest.time) ? ' <em>Accepted</em>' : mehr && !handled ? ` <button class="rv-house" type="button" data-acc="${esc(latest.time)}">Accepted</button>` : '');
       }
 
-      const worked = e => p.rev && e.time.slice(0, 10) <= p.rev;
+      const worked = e => p.rev && e.time <= p.rev;
       const items = of('Comment').map(n => ({ t: n.time, html: `<div class="rv-c${done.has(n.time) || worked(n) ? ' done' : ''}"><p class="rv-meta"><b>${esc(n.from)}</b> <span>${ago(n.time)}</span>`
         + (done.has(n.time) ? ' <em>Done</em>' : worked(n) ? ' <em>Changes made</em>' : mehr && n.from !== 'Mehr' ? ` <button class="rv-house" type="button" data-done="${esc(n.time)}">Mark done</button>` : '')
         + `</p><p class="rv-text">${esc(n.text).replace(/\n/g, '<br>')}</p></div>` }));
